@@ -28,7 +28,7 @@ const ready={
 export function getCaseStudies(base,lang){
  const entries=[...base.slice(0,3),ready[lang].buburuza,...base.slice(3)];
  return entries.map(item=>{
-  if(item.id==='plenum')return {...item,status:'ready',cover:projectCovers.plenum,role:'Founder / Product Designer / AI-assisted Builder',discipline:'AI product / Product Intelligence',line:lang==='ru'?'От разрозненных источников к общей модели продукта.':'From fragmented sources to a shared product model.',headline:lang==='ru'?'Спроектировал продукт, его поведение и процесс разработки с AI.':'Designed the product, its behaviour and its AI-assisted development process.',takeaway:lang==='ru'?'Холст, доказательства и контролируемые выводы в одном рабочем пространстве.':'Canvas, evidence and qualified findings in one workspace.'};
+  if(item.id==='plenum')return {...item,status:'ready',cover:projectCovers.plenum,role:'Founder / Product Designer / AI-assisted Builder',discipline:'AI product / Product Intelligence',line:lang==='ru'?'Сам находит противоречия между документами и созвонами.':'Finds contradictions between documents and calls on its own.',headline:lang==='ru'?'Рабочее пространство, которое само находит противоречия между документами и созвонами проекта и превращает ответ человека в общее решение.':'A workspace that finds contradictions between a project’s documents and calls on its own, and turns a person’s answer into a shared decision.',takeaway:lang==='ru'?'105 из 106 подложенных противоречий найдено в тесте.':'105 of 106 planted contradictions found in testing.'};
   if(item.id==='semrush'){
    const copy=semrushCopy[lang];
    return {...item,status:'ready',cover:image('semrush',0),period:'2025–2026',line:copy.headline,headline:copy.headline,takeaway:copy.takeaway};
