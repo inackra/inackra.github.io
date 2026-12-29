@@ -14,7 +14,7 @@ export const content = {
       text: 'Проектирую AI-продукты, SaaS и дизайн-системы. Соединяю продуктовый подход с опытом в брендинге, 3D и motion.',
       location: '',
       client: 'Обсудить проект', employer: 'Рассмотреть в команду',
-      proof: '8 лет в дизайне · опыт в Semrush, AIO Tech, Evapolar и McCann',
+      proof: '8+ лет в дизайне · опыт в Semrush, AIO Tech, Evapolar и McCann',
       note: 'Первый экран: кто ты, какую пользу приносишь и два пути для посетителя. Оба ведут к общим кейсам, но к разным предложениям сотрудничества.'
     },
     work: {
@@ -77,7 +77,7 @@ export const content = {
     },
     about: {
       label: '03 / Обо мне', title: 'Продуктовая глубина. Визуальный кругозор.',
-      text: ['Я Ян, мультидисциплинарный дизайнер с 8 годами опыта в продуктовом, визуальном и бренд-дизайне.', 'Работал со сложными SaaS-сценариями в AIO Tech, создавал масштабируемые системы в Semrush и объединял бренд, веб и 3D в Evapolar. Сейчас также развиваю собственный AI-продукт Plenum.', 'Мне интересно доводить идею до поведения, которое можно проверить: проектировать сценарии, собирать функциональные прототипы и работать с разработчиками над реализацией.'],
+      text: ['Я Ян, мультидисциплинарный дизайнер с опытом 8+ лет в продуктовом, визуальном и бренд-дизайне.', 'Работал со сложными SaaS-сценариями в AIO Tech, создавал масштабируемые системы в Semrush и объединял бренд, веб и 3D в Evapolar. Сейчас также развиваю собственный AI-продукт Plenum.', 'Мне интересно доводить идею до поведения, которое можно проверить: проектировать сценарии, собирать функциональные прототипы и работать с разработчиками над реализацией.'],
       tools: 'Figma · Claude · Codex · Blender · Adobe · DaVinci Resolve',
       note: 'Здесь появляется человек за работами. Позже можно добавить портрет или авторский визуал; биографию сохраняем короткой.'
     },
@@ -115,7 +115,7 @@ export const content = {
       title: 'I turn complex workflows into clear digital products.',
       text: 'I design AI products, SaaS experiences and design systems, combining product thinking with a background in branding, 3D and motion.',
       location: '', client: 'Discuss a project', employer: 'Explore a team fit',
-      proof: '8 years in design · experience at Semrush, AIO Tech, Evapolar and McCann',
+      proof: '8+ years in design · experience at Semrush, AIO Tech, Evapolar and McCann',
       note: 'The opening explains who you are, what you bring and two possible next steps. Both audiences share the same project evidence, with separate collaboration offers.'
     },
     work: {
@@ -174,7 +174,7 @@ export const content = {
     },
     about: {
       label: '03 / About', title: 'Product depth. Visual range.',
-      text: ['I’m Yan, a multidisciplinary designer with 8 years of multidisciplinary experience across product, visual and brand design.', 'My work spans complex SaaS workflows at AIO Tech, scalable systems at Semrush, and brand, web and 3D at Evapolar. I’m also developing Plenum, an independent AI product.', 'I like taking ideas into behaviour we can test: mapping workflows, building functional prototypes and working with engineers on implementation.'],
+      text: ['I’m Yan, a multidisciplinary designer with 8+ years of multidisciplinary experience across product, visual and brand design.', 'My work spans complex SaaS workflows at AIO Tech, scalable systems at Semrush, and brand, web and 3D at Evapolar. I’m also developing Plenum, an independent AI product.', 'I like taking ideas into behaviour we can test: mapping workflows, building functional prototypes and working with engineers on implementation.'],
       tools: 'Figma · Claude · Codex · Blender · Adobe · DaVinci Resolve',
       note: 'A short introduction to the person behind the work. A portrait or an authored visual can be added later.'
     },

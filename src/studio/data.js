@@ -61,14 +61,14 @@ export const achievements={
   ['15 минут','вместо нескольких часов на лендинг в Semrush'],
   ['800+','макетов за 3 месяца: лендинги, визуалы и рассылки Semrush'],
   ['2 000+','покупателей Evapolar × Loóna за первые 4 месяца'],
-  ['8 лет','в продуктах, брендинге и моушене'],
+  ['8+ лет','в продуктах, брендинге и моушене'],
  ],
  en:[
   ['$3M → $7M','Evapolar revenue on Amazon after the rebrand'],
   ['15 min','instead of hours to build a Semrush landing page'],
   ['800+','layouts in 3 months: Semrush landings, visuals, emails'],
   ['2,000+','Evapolar × Loóna customers in the first 4 months'],
-  ['8 years','across product, brand and motion'],
+  ['8+ years','across product, brand and motion'],
  ],
 };
 
